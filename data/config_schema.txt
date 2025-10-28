@@ -1,0 +1,13 @@
+listen 2 true
+host 2 true
+server_name 2 true
+error_page 2 false
+client_max_body_size 2 false
+root 2 true
+index 2 false
+location 2 false
+cgi_path 2 false
+allow_methods 2 false
+cgi_ext 2 false
+autoindex 2 false
+return 2 false
