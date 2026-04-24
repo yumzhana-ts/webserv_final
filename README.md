@@ -103,6 +103,10 @@ Stress-tested with Siege:
 * Bonus features implemented
 * Final score: **125 / 125**
 
+<img width="945" height="383" alt="image" src="https://github.com/user-attachments/assets/6b91b65b-ec55-468c-9115-975c0aa07590" />
+
+  
+
 ---
 
 ## 💡 Highlights
